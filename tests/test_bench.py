@@ -4,6 +4,7 @@ from types import SimpleNamespace as NS
 import pytest
 
 from frontoffice.agent.llm_agent import LLMAgent
+from frontoffice.data_model.message import Trajectory
 from frontoffice.domains.mock import environment as mock
 from frontoffice.environment.environment import replay
 from frontoffice.evaluator import evaluate, grade_state
@@ -65,7 +66,7 @@ def test_cancel_then_rebook_fails_reschedule_task():
     env.execute("cancel_appointment", {"appointment_id": "A001", "reason": "schedule_conflict"})
     env.execute("create_appointment", {"customer_id": "C003", "service_id": "S3", "provider_id": "P03",
                                        "start": "2027-01-15T11:00"})
-    traj = NS(termination="caller_stop", tool_calls=lambda: [], agent_text=lambda: "")
+    traj = Trajectory(task_id=t.id, termination="caller_stop")
     assert evaluate(t, start, env.toolkit_cls, env.db, traj).reward == 0.0
 
 
