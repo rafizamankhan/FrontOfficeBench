@@ -36,8 +36,7 @@ def to_openai(history: list[Message]) -> list[dict[str, Any]]:
 
 
 def litellm_completion(**kwargs: Any) -> Any:
-    import litellm  # optional dependency: pip install -e ".[llm]"
-
+    import litellm  # pyright: ignore[reportMissingImports]  # optional: pip install -e ".[llm]"
     return litellm.completion(**kwargs)
 
 
