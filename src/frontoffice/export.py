@@ -17,7 +17,7 @@ from frontoffice import CANARY, __version__
 from frontoffice.registry import DOMAINS, get_domain
 
 CARD = """---
-license: apache 2.0
+license: apache-2.0
 pretty_name: frontofficebench
 tags: [agents, benchmark, tool-use, customer-service]
 ---

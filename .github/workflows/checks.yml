@@ -12,8 +12,6 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v6
-        env:
-          GIT_DEFAULT_HASH: sha256
 
       - name: Setup uv
         uses: astral-sh/setup-uv@v5
@@ -28,3 +26,9 @@ jobs:
 
       - name: Pyright
         run: uv run pyright
+
+      - name: Tests
+        run: uv run pytest -q
+
+      - name: Benchmark self-check
+        run: uv run frontoffice check
