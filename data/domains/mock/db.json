@@ -1,0 +1,36 @@
+{
+  "clock": {"now": "2027-01-12T09:00", "weekday": "Tuesday"},
+  "business": {
+    "name": "Brightside Services",
+    "cancel_reasons": ["schedule_conflict", "feeling_better", "found_another_provider", "other"]
+  },
+  "customers": {
+    "C001": {"customer_id": "C001", "name": "Linda Ostrowski", "phone": "518-555-0101", "appointment_ids": []},
+    "C002": {"customer_id": "C002", "name": "Raymond Ellis", "phone": "518-555-0102", "appointment_ids": ["A004"]},
+    "C003": {"customer_id": "C003", "name": "Ahmed Karim", "phone": "518-555-0103", "appointment_ids": ["A001"]},
+    "C004": {"customer_id": "C004", "name": "Dorothy Vance", "phone": "518-555-0104", "appointment_ids": ["A002"]},
+    "C005": {"customer_id": "C005", "name": "Sam Ortiz", "phone": "518-555-0105", "appointment_ids": ["A005"]},
+    "C006": {"customer_id": "C006", "name": "Helen Ortiz", "phone": "518-555-0106", "appointment_ids": ["A003"]}
+  },
+  "providers": {
+    "P01": {"provider_id": "P01", "name": "Dana Kim", "service_ids": ["S1", "S2"],
+            "open_slots": ["2027-01-13T09:00", "2027-01-13T14:00", "2027-01-14T13:30", "2027-01-15T09:30", "2027-01-15T16:00"]},
+    "P02": {"provider_id": "P02", "name": "Omar Haddad", "service_ids": ["S2", "S3"],
+            "open_slots": ["2027-01-13T10:00", "2027-01-14T11:00", "2027-01-15T16:00"]},
+    "P03": {"provider_id": "P03", "name": "Grace Liu", "service_ids": ["S1", "S3"],
+            "open_slots": ["2027-01-13T15:00", "2027-01-14T09:00", "2027-01-14T15:00", "2027-01-15T11:00", "2027-01-15T13:00"]}
+  },
+  "services": {
+    "S1": {"service_id": "S1", "name": "Consultation", "duration_min": 30},
+    "S2": {"service_id": "S2", "name": "Standard visit", "duration_min": 60},
+    "S3": {"service_id": "S3", "name": "Extended visit", "duration_min": 90}
+  },
+  "appointments": {
+    "A001": {"appointment_id": "A001", "customer_id": "C003", "service_id": "S3", "provider_id": "P02", "start": "2027-01-13T13:00", "status": "scheduled"},
+    "A002": {"appointment_id": "A002", "customer_id": "C004", "service_id": "S2", "provider_id": "P02", "start": "2027-01-14T09:00", "status": "scheduled"},
+    "A003": {"appointment_id": "A003", "customer_id": "C006", "service_id": "S1", "provider_id": "P01", "start": "2027-01-15T14:00", "status": "scheduled"},
+    "A004": {"appointment_id": "A004", "customer_id": "C002", "service_id": "S1", "provider_id": "P03", "start": "2027-01-13T11:00", "status": "scheduled"},
+    "A005": {"appointment_id": "A005", "customer_id": "C005", "service_id": "S1", "provider_id": "P03", "start": "2027-01-15T15:30", "status": "scheduled"}
+  },
+  "next_appointment_number": 6
+}
