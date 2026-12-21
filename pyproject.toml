@@ -1,6 +1,6 @@
 [project]
 name = "frontofficebench"
-version = "0.1.0"
+version = "0.1.1"
 description = "FrontOfficeBench: can an AI agent complete the job of a new front-office hire?"
 requires-python = ">=3.11"
 dependencies = ["pydantic>=2.6"]
